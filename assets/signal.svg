@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-label="Weekly GitHub contributions over the last 25 weeks">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+.trace{stroke-dasharray:4000;animation:draw 9s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:4000}55%,100%{stroke-dashoffset:0}}
+.scan{animation:scan 9s linear infinite}
+@keyframes scan{from{transform:translateX(0)}to{transform:translateX(852px)}}
+@media (prefers-reduced-motion:reduce){.trace{animation:none}.scan{display:none}}
+</style>
+<rect x=".5" y=".5" width="899" height="169" rx="12" fill="#06080b" stroke="#1d2631"/>
+<text class="m" x="24" y="30" fill="#4fd8ff">COMMIT SIGNAL</text>
+<text class="m" x="876" y="30" fill="#8d9bad" text-anchor="end">last 25 weeks</text>
+<path d="M24 54H876M24 102H876M24 150H876" stroke="#141b24"/>
+<path d="M24.0 150.0L59.5 150.0L95.0 118.0L130.5 150.0L166.0 150.0L201.5 150.0L237.0 104.7L272.5 150.0L308.0 150.0L343.5 82.1L379.0 54.0L414.5 150.0L450.0 150.0L485.5 150.0L521.0 150.0L556.5 150.0L592.0 118.0L627.5 62.4L663.0 150.0L698.5 150.0L734.0 150.0L769.5 150.0L805.0 150.0L840.5 150.0L876.0 104.7L876 150L24 150Z" fill="#4fd8ff" opacity=".12"/>
+<path class="trace" d="M24.0 150.0L59.5 150.0L95.0 118.0L130.5 150.0L166.0 150.0L201.5 150.0L237.0 104.7L272.5 150.0L308.0 150.0L343.5 82.1L379.0 54.0L414.5 150.0L450.0 150.0L485.5 150.0L521.0 150.0L556.5 150.0L592.0 118.0L627.5 62.4L663.0 150.0L698.5 150.0L734.0 150.0L769.5 150.0L805.0 150.0L840.5 150.0L876.0 104.7" fill="none" stroke="#4fd8ff" stroke-width="2" stroke-linejoin="round"/>
+<rect class="scan" x="24" y="44" width="1.5" height="106" fill="#bff0ff" opacity=".7"/>
+</svg>
