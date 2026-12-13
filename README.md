@@ -2,6 +2,7 @@
 
 <img src="assets/hero.webp" alt="Shlok Patel" width="100%">
 
+<a href="https://portfolio-ten-ashen-573ttsnidn.vercel.app"><img src="assets/btn-live.svg" alt="Live portfolio"></a>&nbsp;
 <a href="https://github.com/shlok7120/portfolio"><img src="assets/btn-portfolio.svg" alt="Portfolio source"></a>&nbsp;
 <a href="https://www.linkedin.com/in/shlok-patel-028847367/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>&nbsp;
 <a href="mailto:shlok7120.sp@gmail.com"><img src="assets/btn-email.svg" alt="Email"></a>
